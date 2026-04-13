@@ -1,0 +1,15 @@
+openai>=1.30.0          # OpenAI SDK — works unchanged with NVIDIA NIM base_url
+python-pptx>=0.6.21
+matplotlib>=3.8.0
+pandas>=2.0.0
+mistune>=3.0.0
+pydantic>=2.0.0
+pillow>=10.0.0
+numpy>=1.26.0
+scikit-learn>=1.4.0     # cosine_similarity for embedding dedup
+lxml>=4.9.0
+click>=8.1.0
+python-dotenv>=1.0.0
+rich>=13.0.0
+aiohttp>=3.9.0          # async HTTP for parallel specialist calls
+requests>=2.31.0        # sync HTTP for reranker REST endpoint

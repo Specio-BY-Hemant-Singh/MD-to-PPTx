@@ -1,0 +1,22 @@
+# Environments
+.env
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Output
+output/
+temp_assets/
+results.json
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
